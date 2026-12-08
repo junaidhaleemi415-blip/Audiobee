@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+}
+
+.Header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:25px;
+    
+}
+.head{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+.link{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    background: #00D4FF;
+background: linear-gradient(90deg, rgb(5, 101, 121) 7%, rgba(1, 180, 234, 1) 16%, rgba(9, 9, 121, 1) 54%, rgb(17, 12, 118) 82%);
+}
+link,ul,li{
+    display: flex;
+    gap: 25px;
+    color: white;
+
+}
+.imgs img{
+    width: 600px;
+    height: 600px;
+    object-fit: cover;
+}
+
+.shop{
+    width: 100%;
+    padding: 25px;
+   display: flex;
+   justify-content: space-between;
+    background: url('two.jpeg');
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+
+
+}
+.shops h1{
+    font-size: 100px;
+    margin-top: 15px;
+    letter-spacing: 2px;
+    word-spacing: 8px;
+}
+button{
+    padding: 15px 30px;
+    background-color:blue;
+    color: white;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+}
+.box-1{
+    display: flex;
+    gap: 10px;
+    padding: 16px;
+    background: white;
+    height: 152px;
+    border-radius: 12px;
+    position: absolute;
+    right: 430px;
+    top: 400px;
+}
+.box-1 img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
